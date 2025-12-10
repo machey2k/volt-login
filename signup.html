@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account - Volt Web App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Create Account</h2>
+
+    <div class="input-group">
+        <label>Full Name</label>
+        <input id="name" type="text" placeholder="Enter your full name">
+    </div>
+
+    <div class="input-group">
+        <label>Email</label>
+        <input id="signup-email" type="text" placeholder="Enter your email">
+    </div>
+
+    <div class="input-group">
+        <label>Password</label>
+        <input id="signup-pass" type="password" placeholder="Enter your password">
+        <span class="show-btn" onclick="togglePassword('signup-pass')">Show</span>
+    </div>
+
+    <div class="input-group">
+        <label>Repeat Password</label>
+        <input id="signup-pass2" type="password" placeholder="Repeat your password">
+        <span class="show-btn" onclick="togglePassword('signup-pass2')">Show</span>
+    </div>
+
+    <button class="btn" onclick="signupUser()">Sign Up</button>
+    <a href="login.html" class="link">Already have an account? Login</a>
+</div>
+
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <h3 id="modal-text"></h3>
+        <button onclick="closeModal()">OK</button>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

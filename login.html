@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Volt Web App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Login</h2>
+
+    <div class="input-group">
+        <label>Email</label>
+        <input id="login-email" type="text" placeholder="Enter your email">
+    </div>
+
+    <div class="input-group">
+        <label>Password</label>
+        <input id="login-pass" type="password" placeholder="Enter your password">
+        <span class="show-btn" onclick="togglePassword('login-pass')">Show</span>
+    </div>
+
+    <button class="btn" onclick="loginUser()">Login</button>
+    <a href="signup.html" class="link">Create Account</a>
+</div>
+
+<!-- Success Modal -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <h3 id="modal-text"></h3>
+        <button onclick="closeModal()">OK</button>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
